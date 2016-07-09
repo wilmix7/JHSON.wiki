@@ -6,15 +6,18 @@ Welcome to the JHSON wiki!
 
 JHSON   is  the     important  ,  interactive   WebService   of  all ,  used  with  WDBAJ$  Database  Server
 
+It   is  ranked  as  No:1  WebService  and  WSON is  ranked  as  2nd one.
+
+And  JSON  as  3rd one.
 
 What   is  JHSON?
 ----------------
 
-JHSON   means   JDollar  Html  Syntax   Object   Notation  which    is  invented  by  wilmix   jemin  j
+JHSON   means   JAS  Html  Syntax   Object   Notation  which    is  invented  by  wilmix   jemin  j  in J$  
 
-in  JDollar  Technology.
+Technology.
 
-JHSON  is  used  as   a  Restful  webservice    with  JAVA,  JDollar, .Net,etc .
+JHSON  is  used  as   a  Restful  webservice   with  JAS.
 
 So  it  is  platform   independant  technology  and   interactive   technology   of  
 
@@ -71,4 +74,4 @@ so  it  is   called   as  JHSON  Webservice.
 
 Bibblical  References  :
 -----------------------
-Kindly  see  JeminInformationTechnology  Website for   more  Details...
+Kindly  see  JeminInformationTechnology Website for   more  Details...
